@@ -5,7 +5,7 @@
 # The generated soc_4core_trial_wrapper port is named sys_clk.  Do not use
 # -quiet here: a renamed/missing clock port must be visible as a constraint
 # error instead of silently leaving every sequential path unconstrained.
-create_clock -name sys_clk_in -period 9.800 [get_ports sys_clk]
+#create_clock -name sys_clk_in -period 9.800 [get_ports sys_clk]
 
 # -----------------------------------------------------------------------------
 # BOARD-SPECIFIC I/O -- intentionally left commented until the exact board and
@@ -22,3 +22,14 @@ create_clock -name sys_clk_in -period 9.800 [get_ports sys_clk]
 # If the physical reset button is active-low, do not compensate by guessing an
 # XDC property.  Confirm the schematic first, then invert/synchronize reset in
 # RTL or the Block Design so simulation and hardware use the same polarity.
+# VCU129 CLK_100M_RLD3 - 100 MHz differential
+set_property PACKAGE_PIN L23 [get_ports CLK_IN1_D_0_clk_p]
+set_property PACKAGE_PIN L22 [get_ports CLK_IN1_D_0_clk_n]
+set_property IOSTANDARD DIFF_SSTL12 \
+    [get_ports {CLK_IN1_D_0_clk_p CLK_IN1_D_0_clk_n}]
+
+# VCU129 CPU_RESET - active high
+set_property PACKAGE_PIN T34 [get_ports ext_reset_in]
+set_property IOSTANDARD LVCMOS18 [get_ports ext_reset_in]
+# CPU_RESET is an asynchronous board push button
+set_false_path -from [get_ports ext_reset_in]
