@@ -372,38 +372,30 @@
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_proc_sys_reset_0_0_4/soc_4core_trial_proc_sys_reset_0_0.xci">
           <Proxy FileSetName="soc_4core_trial_proc_sys_reset_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_mem_bram_0_4/soc_4core_trial_mem_bram_0.xci">
-          <Proxy FileSetName="soc_4core_trial_mem_bram_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_system_ila_0_0/soc_4core_trial_system_ila_0_0.xci">
-          <Proxy FileSetName="soc_4core_trial_system_ila_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_xbar_0_4/soc_4core_trial_xbar_0.xci">
-          <Proxy FileSetName="soc_4core_trial_xbar_0"/>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_cpu0_0_4/soc_4core_trial_cpu0_0.xci">
+          <Proxy FileSetName="soc_4core_trial_cpu0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_clk_wiz_0_0/soc_4core_trial_clk_wiz_0_0.xci">
           <Proxy FileSetName="soc_4core_trial_clk_wiz_0_0"/>
         </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_system_ila_0_0/soc_4core_trial_system_ila_0_0.xci">
+          <Proxy FileSetName="soc_4core_trial_system_ila_0_0"/>
+        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_dma0_0_4/soc_4core_trial_dma0_0.xci">
           <Proxy FileSetName="soc_4core_trial_dma0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_xbar_0_4/soc_4core_trial_xbar_0.xci">
+          <Proxy FileSetName="soc_4core_trial_xbar_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_mem_bram_0_4/soc_4core_trial_mem_bram_0.xci">
+          <Proxy FileSetName="soc_4core_trial_mem_bram_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_mem_ctrl_0_4/soc_4core_trial_mem_ctrl_0.xci">
           <Proxy FileSetName="soc_4core_trial_mem_ctrl_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_cpu0_0_4/soc_4core_trial_cpu0_0.xci">
-          <Proxy FileSetName="soc_4core_trial_cpu0_0"/>
-        </CompFileExtendedInfo>
       </File>
       <File Path="$PGENDIR/sources_1/bd/soc_4core_trial/hdl/soc_4core_trial_wrapper.v">
         <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/rtl/legacy_2core/RV32_IP_Wrapper.v">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -501,14 +493,6 @@
         </FileInfo>
       </File>
       <File Path="$PPRDIR/sim/tb_core_instruction_legality.v">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../Study/KLTN/Risc_V_new/Risc_V/sim/tb_top.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -693,9 +677,7 @@
     </Run>
     <Run Id="soc_4core_trial_cpu0_0_synth_1" Type="Ft3:Synth" SrcSet="soc_4core_trial_cpu0_0" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -703,7 +685,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1">
+    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
@@ -716,6 +698,7 @@
         <Step Id="post_route_phys_opt_design"/>
         <Step Id="write_bitstream"/>
       </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
       <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2022"/>
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
@@ -973,9 +956,7 @@
     </Run>
     <Run Id="soc_4core_trial_cpu0_0_impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
