@@ -3,7 +3,7 @@
 <!--                                                         -->
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.   -->
 
-<Project Version="7" Minor="61" Path="C:/Users/ADMIN/Documents/GitHub/KLTN/Risc_V_new/Risc_V/Risc_V.xpr">
+<Project Version="7" Minor="61" Path="D:/KLTN_V1/KLTN/Risc_V_new/Risc_V/Risc_V.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="a6b223bd21344ec8ae3a0f6d79fa8dba"/>
@@ -90,273 +90,273 @@
   <FileSets Version="1" Minor="31">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PPRDIR/rtl/core/ALU.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/ALU.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/ALU_Decoder.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/ALU_Decoder.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/Control_Unit.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/Control_Unit.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/Main_Decoder.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/Main_Decoder.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/Mux_3_by_1.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/Mux_3_by_1.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/PC_Adder.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/PC_Adder.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/PC_module.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/PC_module.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/RV32IMA.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/RV32IMA.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/Register_File.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/Register_File.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/Sign_Extend.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/Sign_Extend.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/interconnect/ahb/ahb_lite_arbiter_8m1s.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/interconnect/ahb/ahb_lite_arbiter_8m1s.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/interconnect/ahb/ahb_lite_l1_adapter.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/interconnect/ahb/ahb_lite_l1_adapter.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/interconnect/ahb/ahb_lite_l1_slave_adapter.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/interconnect/ahb/ahb_lite_l1_slave_adapter.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/mmu/cache_controller_mmu.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/mmu/cache_controller_mmu.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/debug/cache_debug_buffer.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/debug/cache_debug_buffer.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/cache_maintenance_tracker.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/cache_maintenance_tracker.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/core_l1_wrapper.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/core_l1_wrapper.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/csr_trap_unit.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/csr_trap_unit.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/decode_stage.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/decode_stage.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/ex_mem_registers.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/ex_mem_registers.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/execute_stage.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/execute_stage.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/fetch_stage.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/fetch_stage.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/hazard_unit.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/hazard_unit.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/id_ex_registers.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/id_ex_registers.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/if_id_registers.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/if_id_registers.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/l1_dcache.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/l1_dcache.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/l1_icache.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/l1_icache.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/l2_cache.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/l2_cache.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/mem_wb_registers.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/mem_wb_registers.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/memory_stage.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/memory_stage.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/mux.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/mux.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/physical_core_wrapper.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/physical_core_wrapper.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_soc_ahb.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_soc_ahb.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/common/reset_sync.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/common/reset_sync.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/store_unit.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/store_unit.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/sys_decoder.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/sys_decoder.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/cache/system_cache_maintenance.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/cache/system_cache_maintenance.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/core/writeback_stage.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/writeback_stage.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_axi_wrapper_ahb.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_axi_wrapper_ahb.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -369,21 +369,6 @@
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_clk_wiz_0_0/soc_4core_trial_clk_wiz_0_0.xci">
-          <Proxy FileSetName="soc_4core_trial_clk_wiz_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_xbar_0_4/soc_4core_trial_xbar_0.xci">
-          <Proxy FileSetName="soc_4core_trial_xbar_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_cpu0_0_4/soc_4core_trial_cpu0_0.xci">
-          <Proxy FileSetName="soc_4core_trial_cpu0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_dma0_0_4/soc_4core_trial_dma0_0.xci">
-          <Proxy FileSetName="soc_4core_trial_dma0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_mem_ctrl_0_4/soc_4core_trial_mem_ctrl_0.xci">
-          <Proxy FileSetName="soc_4core_trial_mem_ctrl_0"/>
-        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_proc_sys_reset_0_0_4/soc_4core_trial_proc_sys_reset_0_0.xci">
           <Proxy FileSetName="soc_4core_trial_proc_sys_reset_0_0"/>
         </CompFileExtendedInfo>
@@ -393,17 +378,24 @@
         <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_system_ila_0_0/soc_4core_trial_system_ila_0_0.xci">
           <Proxy FileSetName="soc_4core_trial_system_ila_0_0"/>
         </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_xbar_0_4/soc_4core_trial_xbar_0.xci">
+          <Proxy FileSetName="soc_4core_trial_xbar_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_clk_wiz_0_0/soc_4core_trial_clk_wiz_0_0.xci">
+          <Proxy FileSetName="soc_4core_trial_clk_wiz_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_dma0_0_4/soc_4core_trial_dma0_0.xci">
+          <Proxy FileSetName="soc_4core_trial_dma0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_mem_ctrl_0_4/soc_4core_trial_mem_ctrl_0.xci">
+          <Proxy FileSetName="soc_4core_trial_mem_ctrl_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="soc_4core_trial.bd" FileRelPathName="ip/soc_4core_trial_cpu0_0_4/soc_4core_trial_cpu0_0.xci">
+          <Proxy FileSetName="soc_4core_trial_cpu0_0"/>
+        </CompFileExtendedInfo>
       </File>
       <File Path="$PGENDIR/sources_1/bd/soc_4core_trial/hdl/soc_4core_trial_wrapper.v">
         <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/rtl/core/load_unit.v">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -417,7 +409,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/boot/boot_ctrl.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/boot/boot_ctrl.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -425,7 +417,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/coherence/coherence_manager.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_axi_wrapper_ahb_bootable.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -433,7 +425,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_axi_wrapper.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/coherence/coherence_manager.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -441,7 +433,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_axi_wrapper_ahb_bootable.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/core/load_unit.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -449,7 +441,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_axi_wrapper_bootable.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_axi_wrapper.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -457,7 +449,15 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/rtl/soc/quad_core_soc.v">
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_axi_wrapper_bootable.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/RTL_muiltiple_mode/soc/quad_core_soc.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -508,7 +508,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="D:/Study/KLTN/Risc_V_new/Risc_V/sim/tb_top.v">
+      <File Path="$PPRDIR/../../../../Study/KLTN/Risc_V_new/Risc_V/sim/tb_top.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -577,16 +577,16 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="soc_4core_trial_cpu0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/soc_4core_trial_cpu0_0" RelGenDir="$PGENDIR/soc_4core_trial_cpu0_0">
+    <FileSet Name="soc_4core_trial_system_ila_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/soc_4core_trial_system_ila_0_0" RelGenDir="$PGENDIR/soc_4core_trial_system_ila_0_0">
       <Config>
-        <Option Name="TopModule" Val="soc_4core_trial_cpu0_0"/>
+        <Option Name="TopModule" Val="soc_4core_trial_system_ila_0_0"/>
         <Option Name="dataflowViewerSettings" Val="min_width=16"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="soc_4core_trial_system_ila_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/soc_4core_trial_system_ila_0_0" RelGenDir="$PGENDIR/soc_4core_trial_system_ila_0_0">
+    <FileSet Name="soc_4core_trial_cpu0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/soc_4core_trial_cpu0_0" RelGenDir="$PGENDIR/soc_4core_trial_cpu0_0">
       <Config>
-        <Option Name="TopModule" Val="soc_4core_trial_system_ila_0_0"/>
+        <Option Name="TopModule" Val="soc_4core_trial_cpu0_0"/>
         <Option Name="dataflowViewerSettings" Val="min_width=16"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
@@ -681,7 +681,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="soc_4core_trial_cpu0_0_synth_1" Type="Ft3:Synth" SrcSet="soc_4core_trial_cpu0_0" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1">
+    <Run Id="soc_4core_trial_system_ila_0_0_synth_1" Type="Ft3:Synth" SrcSet="soc_4core_trial_system_ila_0_0" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_system_ila_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/soc_4core_trial_system_ila_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
@@ -691,7 +691,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="soc_4core_trial_system_ila_0_0_synth_1" Type="Ft3:Synth" SrcSet="soc_4core_trial_system_ila_0_0" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_system_ila_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/soc_4core_trial_system_ila_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_synth_1">
+    <Run Id="soc_4core_trial_cpu0_0_synth_1" Type="Ft3:Synth" SrcSet="soc_4core_trial_cpu0_0" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -703,7 +703,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1">
+    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
@@ -716,7 +716,6 @@
         <Step Id="post_route_phys_opt_design"/>
         <Step Id="write_bitstream"/>
       </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
       <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2022"/>
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
@@ -955,7 +954,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="soc_4core_trial_cpu0_0_impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1">
+    <Run Id="soc_4core_trial_system_ila_0_0_impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_system_ila_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="soc_4core_trial_system_ila_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
@@ -972,7 +971,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="soc_4core_trial_system_ila_0_0_impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_system_ila_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="soc_4core_trial_system_ila_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_system_ila_0_0_impl_1">
+    <Run Id="soc_4core_trial_cpu0_0_impl_1" Type="Ft2:EntireDesign" Part="xcvu29p-fsga2577-2L-e" ConstrsSet="soc_4core_trial_cpu0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="soc_4core_trial_cpu0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/soc_4core_trial_cpu0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
           <Desc>Default settings for Implementation.</Desc>
